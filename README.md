@@ -4,8 +4,6 @@
 
 [**Try the interactive demo**](https://orbit-ios.vercel.app/demo) · [**Watch the two-minute video**](https://orbit-ios.vercel.app/demo#film) · [**View the pitch deck**](https://orbit-slides-jade.vercel.app/#5)
 
-**Contributor** · [Nikhil (@ndash07)](https://github.com/ndash07)
-
 Orbit helps job seekers answer two questions about a role. Which parts of my experience should I highlight, and what should I learn next?
 
 Six AI agents compare a job posting with the applicant’s CV, tailor the draft to the role and turn skill gaps into a personalised daily learning plan.
